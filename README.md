@@ -67,6 +67,7 @@
 | **Aider** | AI pair programmer in your terminal that edits your git repo directly. | ⭐ 24k+ | [Repo](https://github.com/Aider-AI/aider) |
 | **Jan** | Offline, privacy-first ChatGPT alternative that runs 100% on your machine. | ⭐ 27k+ | [Repo](https://github.com/menloresearch/jan) |
 | **AnythingLLM** | All-in-one app for RAG, agents & local chat over your own documents. | ⭐ 30k+ | [Repo](https://github.com/Mintplex-Labs/anything-llm) |
+| **Orkas** | Cite PDF and office document passages in a desktop project with a compatible local model endpoint. | ⭐ 8k+ | [Repo](https://github.com/Orkas-AI/Orkas) |
 | **Chroma** | AI-native embedding/vector database — the memory layer for RAG apps. | ⭐ 20k+ | [Repo](https://github.com/chroma-core/chroma) |
 | **Marker** | Convert PDFs (and more) to clean Markdown — perfect for feeding LLMs. | ⭐ 23k+ | [Repo](https://github.com/datalab-to/marker) |
 | **PaddleOCR** | Turn any PDF or image into structured data for your AI — lightweight OCR in 100+ languages. | ⭐ 80k+ | [Repo](https://github.com/PaddlePaddle/PaddleOCR) |
