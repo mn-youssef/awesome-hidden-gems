@@ -203,6 +203,7 @@
 
 | Tool | What it saves you from | Quick start |
 |------|------------------------|-------------|
+| **[Project Ready](https://github.com/uniqueopensource/project-ready)** | Checks a Node.js checkout for missing dependencies, an incompatible Node version, and missing environment variables. | `npx @unique50101/project-ready@beta` |
 | **React Doctor** | Static-analysis audit for React — flags state, effects, performance, security & a11y issues (Next.js, Vite, RN). | `npx react-doctor@latest` |
 | **react-scan** | Find & fix slow React re-renders — highlights them right in the browser. | `npx react-scan@latest localhost:3000` |
 | **Knip** | Hunt down unused files, exports & dependencies in JS/TS projects. | `npx knip` |
